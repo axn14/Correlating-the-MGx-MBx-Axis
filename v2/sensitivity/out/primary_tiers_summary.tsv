@@ -1,0 +1,31 @@
+rule	targets	tier	n
+as_run	all	Conclusive	1
+as_run	all	Supported	81
+as_run	all	Single-class	175
+as_run	all	Observational only	756
+as_run	all	Unsupported	3280
+as_run	a_priori_class	Conclusive	1
+as_run	a_priori_class	Supported	74
+as_run	a_priori_class	Single-class	145
+as_run	a_priori_class	Observational only	355
+as_run	a_priori_class	Unsupported	1417
+as_run	stage_associated	Conclusive	0
+as_run	stage_associated	Supported	7
+as_run	stage_associated	Single-class	30
+as_run	stage_associated	Observational only	401
+as_run	stage_associated	Unsupported	1863
+primary	all	Conclusive	0
+primary	all	Supported	13
+primary	all	Single-class	85
+primary	all	Observational only	338
+primary	all	Unsupported	3857
+primary	a_priori_class	Conclusive	0
+primary	a_priori_class	Supported	9
+primary	a_priori_class	Single-class	52
+primary	a_priori_class	Observational only	135
+primary	a_priori_class	Unsupported	1796
+primary	stage_associated	Conclusive	0
+primary	stage_associated	Supported	4
+primary	stage_associated	Single-class	33
+primary	stage_associated	Observational only	203
+primary	stage_associated	Unsupported	2061

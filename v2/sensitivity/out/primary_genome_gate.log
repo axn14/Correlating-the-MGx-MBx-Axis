@@ -1,0 +1,23 @@
+genome-gated KEGG targets: 27; among the 47 targets: 27
+primary              Supported+ 13  (27 s)
+primary_genome_gate  Supported+ 9  (54 s)
+primary reproduces base_rate_gate_uniform_summary.tsv (mofa_x, significance rate): OK
+               rule                       statistic  observed  null_mean  null_lo95  null_hi95  p_empirical
+            primary              supported_plus_all        13       5.01        2.0        9.0       0.0010
+            primary                  conclusive_all         0       0.01        0.0        0.0       1.0000
+            primary   supported_plus_a_priori_class         9       3.42        1.0        7.0       0.0020
+            primary supported_plus_stage_associated         4       1.59        0.0        4.0       0.0549
+primary_genome_gate              supported_plus_all         9       2.71        0.0        6.0       0.0010
+primary_genome_gate                  conclusive_all         0       0.00        0.0        0.0       1.0000
+primary_genome_gate   supported_plus_a_priori_class         7       2.13        0.0        5.0       0.0010
+primary_genome_gate supported_plus_stage_associated         2       0.59        0.0        2.0       0.1139
+                      Species               Metabolite Classes_supporting
+           CAG-83 sp000435555 C00624_N-Acetylglutamate    2/2 classes: OX
+        Ruminococcus_B gnavus        C00398_Tryptamine    2/2 classes: OG
+        Ruminococcus_B gnavus    C05332_Phenethylamine    2/2 classes: OG
+        Enterococcus faecalis          C00483_Tyramine    2/3 classes: OR
+          UBA3818 sp904397845 C00624_N-Acetylglutamate    2/2 classes: OX
+         UMGS1975 sp900546685 C00624_N-Acetylglutamate    2/2 classes: OX
+Allochristensenella caecavium C00624_N-Acetylglutamate    2/2 classes: OX
+ Allisonella histaminiformans C05127_1-Methylhistamine    2/2 classes: OX
+        Erwinia_A teleogrylli               C00079_Phe    2/2 classes: OX

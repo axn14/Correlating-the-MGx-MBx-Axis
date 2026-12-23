@@ -91,3 +91,8 @@ Full_analysis_results.zip
 
 # The author's own working note, deliberately kept out of the repo.
 writeup/read_programme_alternative.md
+
+# generated benchmark inputs and outputs (CONTRACTS 5d-vii)
+v2/benchmark/inputs/
+
+v2/benchmark/outputs/large/

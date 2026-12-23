@@ -1,0 +1,68 @@
+Pipeline helpers defined (nested CV, fixed-parameter permutation test, signed SHAP).
+47 targets from the run's benchmark table; 8 workers
+check 3 OK: per-fold routine reproduces nested_cv_auc on Phe
+ 1/47 Phe                                run 0.738 as-run 0.739 in-fold 0.762 delta +0.023  conf 0.444/0.448  (75 s)
+ 2/47 Leu                                run 0.727 as-run 0.724 in-fold 0.729 delta +0.005  conf 0.511/0.500  (122 s)
+ 3/47 Val                                run 0.717 as-run 0.719 in-fold 0.728 delta +0.009  conf 0.499/0.526  (167 s)
+ 4/47 N1-Acetylspermine                  run 0.568 as-run 0.536 in-fold 0.560 delta +0.024  conf 0.634/0.693  (213 s)
+ 5/47 Tyr                                run 0.659 as-run 0.643 in-fold 0.629 delta -0.014  conf 0.558/0.578  (258 s)
+ 6/47 Citrulline                         run 0.691 as-run 0.688 in-fold 0.643 delta -0.046  conf 0.520/0.537  (301 s)
+ 7/47 Homoserine                         run 0.567 as-run 0.551 in-fold 0.581 delta +0.031  conf 0.463/0.446  (345 s)
+ 8/47 N-Acetylhistidine                  run 0.620 as-run 0.644 in-fold 0.598 delta -0.046  conf 0.450/0.483  (400 s)
+ 9/47 Ala-Ala                            run 0.617 as-run 0.615 in-fold 0.535 delta -0.080  conf 0.482/0.497  (448 s)
+10/47 Hydroxyproline                     run 0.644 as-run 0.652 in-fold 0.664 delta +0.012  conf 0.534/0.542  (495 s)
+11/47 N1,N8-Diacetylspermidine           run 0.608 as-run 0.639 in-fold 0.628 delta -0.010  conf 0.462/0.515  (539 s)
+12/47 Asp                                run 0.775 as-run 0.782 in-fold 0.791 delta +0.010  conf 0.482/0.483  (585 s)
+13/47 dTMP                               run 0.768 as-run 0.760 in-fold 0.745 delta -0.015  conf 0.407/0.429  (630 s)
+14/47 N-Methylglutamate                  run 0.752 as-run 0.760 in-fold 0.713 delta -0.047  conf 0.458/0.436  (673 s)
+15/47 Isobutyryl CoA                     run 0.696 as-run 0.679 in-fold 0.664 delta -0.015  conf 0.480/0.489  (717 s)
+16/47 Citramalate                        run 0.572 as-run 0.560 in-fold 0.572 delta +0.013  conf 0.597/0.588  (768 s)
+17/47 2,5-Dihydroxybenzoate              run 0.563 as-run 0.580 in-fold 0.526 delta -0.054  conf 0.627/0.664  (815 s)
+18/47 N-alpha,N-alpha-Dimethylhistidine  run 0.521 as-run 0.519 in-fold 0.542 delta +0.023  conf 0.632/0.649  (863 s)
+19/47 N1-Acetylspermidine                run 0.625 as-run 0.592 in-fold 0.613 delta +0.021  conf 0.430/0.492  (906 s)
+20/47 2-Hydroxyoctanoate                 run 0.620 as-run 0.628 in-fold 0.636 delta +0.008  conf 0.762/0.797  (954 s)
+21/47 N,N-Dimethylglycine                run 0.684 as-run 0.687 in-fold 0.680 delta -0.007  conf 0.518/0.563  (998 s)
+22/47 Ser                                run 0.740 as-run 0.743 in-fold 0.731 delta -0.012  conf 0.555/0.566  (1043 s)
+23/47 Urocanate                          run 0.659 as-run 0.673 in-fold 0.662 delta -0.011  conf 0.456/0.473  (1092 s)
+24/47 5-Hydroxylysine                    run 0.586 as-run 0.605 in-fold 0.622 delta +0.017  conf 0.483/0.500  (1136 s)
+25/47 4-(beta-Acetylaminoethyl)imidazole run 0.720 as-run 0.712 in-fold 0.690 delta -0.022  conf 0.420/0.404  (1176 s)
+26/47 Carnosine                          run 0.655 as-run 0.652 in-fold 0.635 delta -0.017  conf 0.524/0.517  (1218 s)
+27/47 1-Methylhistamine                  run 0.719 as-run 0.701 in-fold 0.706 delta +0.005  conf 0.455/0.465  (1259 s)
+28/47 N6,N6,N6-Trimethyllysine           run 0.638 as-run 0.631 in-fold 0.608 delta -0.023  conf 0.433/0.446  (1302 s)
+29/47 Mannosamine                        run 0.582 as-run 0.571 in-fold 0.606 delta +0.035  conf 0.700/0.750  (1346 s)
+30/47 Histidinol                         run 0.556 as-run 0.559 in-fold 0.580 delta +0.022  conf 0.678/0.761  (1391 s)
+31/47 Putrescine                         run 0.777 as-run 0.790 in-fold 0.785 delta -0.005  conf 0.545/0.557  (1435 s)
+32/47 Spermidine                         run 0.645 as-run 0.651 in-fold 0.667 delta +0.016  conf 0.516/0.558  (1481 s)
+33/47 Spermine                           run 0.628 as-run 0.626 in-fold 0.659 delta +0.033  conf 0.777/0.814  (1522 s)
+34/47 Agmatine                           run 0.608 as-run 0.637 in-fold 0.615 delta -0.022  conf 0.506/0.505  (1574 s)
+35/47 Cadaverine                         run 0.747 as-run 0.748 in-fold 0.742 delta -0.006  conf 0.507/0.532  (1615 s)
+36/47 Ornithine                          run 0.647 as-run 0.633 in-fold 0.631 delta -0.002  conf 0.469/0.501  (1653 s)
+37/47 Arg                                run 0.661 as-run 0.655 in-fold 0.675 delta +0.019  conf 0.613/0.608  (1698 s)
+38/47 Glu                                run 0.792 as-run 0.792 in-fold 0.790 delta -0.002  conf 0.571/0.569  (1738 s)
+39/47 Lys                                run 0.547 as-run 0.539 in-fold 0.584 delta +0.044  conf 0.525/0.525  (1778 s)
+40/47 Trp                                run 0.579 as-run 0.590 in-fold 0.603 delta +0.013  conf 0.462/0.493  (1828 s)
+41/47 His                                run 0.527 as-run 0.568 in-fold 0.547 delta -0.021  conf 0.476/0.529  (1880 s)
+42/47 GABA                               run 0.700 as-run 0.690 in-fold 0.708 delta +0.019  conf 0.414/0.452  (1929 s)
+43/47 Histamine                          run 0.687 as-run 0.708 in-fold 0.689 delta -0.018  conf 0.381/0.396  (1981 s)
+44/47 Tryptamine                         run 0.760 as-run 0.760 in-fold 0.756 delta -0.004  conf 0.564/0.585  (2036 s)
+45/47 Tyramine                           run 0.680 as-run 0.667 in-fold 0.636 delta -0.031  conf 0.539/0.574  (2090 s)
+46/47 N-Acetylglutamate                  run 0.795 as-run 0.804 in-fold 0.800 delta -0.004  conf 0.492/0.503  (2137 s)
+47/47 Phenethylamine                     run 0.792 as-run 0.794 in-fold 0.778 delta -0.017  conf 0.637/0.616  (2188 s)
+n_targets                                      47
+n_q_lt_0.05                                    41
+delta_mean                              -0.003159
+delta_median                            -0.004149
+delta_min                               -0.080306
+delta_max                                  0.0443
+delta_mean_q_lt_0.05                    -0.004821
+delta_median_q_lt_0.05                  -0.004171
+n_delta_below_-0.02                            10
+hardware_gap_mean_abs                    0.011145
+hardware_gap_max_abs                     0.041081
+auc_infold_mean                          0.660608
+auc_asrun_here_mean                      0.663767
+unattributable_run                              8
+unattributable_asrun_here                       8
+unattributable_infold                           8
+newly_unattributable_infold_q_lt_0.05            
+runtime_s                                    2188

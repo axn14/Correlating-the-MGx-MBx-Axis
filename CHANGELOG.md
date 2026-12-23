@@ -1,5 +1,66 @@
 # Changelog
 
+## v2.1 (December 2026)
+
+Archived at Zenodo: DOI assigned when this release is archived.
+
+v2.1 adds the post hoc analyses, the non-voting benchmark and an exploratory follow-up. The
+analysis core is unchanged: `utils.py`, `checks.py` and `evidence_tools.py` are byte-identical
+to v2.0, and every v2.0 result still reproduces.
+
+### The primary rule changed, after the results were seen
+
+CONTRACTS §5d required that a source whose base rate exceeds 0.2 for a target cannot support
+that target. The implementation applied this per target to the reference-genome, gene and
+community-model sources only. It used a single metabolome-wide rate for MOFA co-loading
+(2,326 of 17,251 calls, 0.135) and did not gate independent replication at all.
+
+On 18 December 2026, after the run, its null and a critical review had all been read, the gate
+as written was made primary. `v2/sensitivity/base_rate_gate_uniform.py` applies it per target to
+every source and recomputes the chance expectation under each variant. The manuscript reports
+**13 Supported links against 5.01 expected by chance**, with the implementation's **82 against
+45.0** beside them, and no link in the top tier under either rule.
+
+This amendment followed the results it governs. It is dated as such, with every other rule, in
+the manuscript's Additional file 1: Table S5.
+
+### New: `v2/sensitivity/`
+
+Post hoc analyses, each reproducing an earlier committed result before reporting anything new:
+
+- `base_rate_gate_uniform.py`, the gate applied per target to every source, with its null;
+- `primary_tiers.py`, the tier of every pair under both rules;
+- `class_null_stratified.py` and `class_null_stratified_primary.py`, the tier-rule null with
+  each class permuted within metabolite and species-prevalence tertile;
+- `primary_genome_gate.py`, the primary rule plus a genome-level class-G gate, with its null;
+- `class_g_sweep.py`, `class_g_denominator.py`, `class_g_genome_gate.py`, gene-evidence
+  thresholds and denominators;
+- `agora2_producing_ecs.py`, producing enzymes per target with every EC of a reaction read;
+- `known_producer_recovery.py`, eight literature-defined producer pairs. The pair set and the
+  inclusion rule were written after the results existed;
+- `pqn_order.py`, `nb03_infold_residualisation.py`, `micom_certification.py`,
+  `joint_model_rgnavus_eramosum.py`.
+
+### New: `v2/benchmark/`
+
+MelonnPan and MIMOSA2 as a non-voting benchmark (CONTRACTS §5d-vii, fixed before either was
+installed). MIMOSA2's documented route needs a licensed KEGG reference we did not hold, so it
+was run on AGORA2 networks supplied directly; that result reflects our adaptation rather than
+the tool, and a corrected run is pending.
+
+### New: `v2/followup/`
+
+Exploratory work of 23 December 2026, **outside the manuscript and not citable in it**: whether
+the summed abundance of a target's producing-enzyme gene families, or of the species carrying
+them, tracks the metabolite. Both are negative against size- and prevalence-matched random sets.
+`RESULT_2026-12-23.md` states what the tests do and do not establish.
+
+### Known limitations carried into this release
+
+- Fourteen new scripts hard-code the run-output path and need editing to re-run elsewhere.
+- The per-sample gene abundances for the CRC-associated targets were never retrieved from the
+  HPC system; `v2/genes/out/gf_stage_rows.tsv.gz` holds only the row index.
+
 ## v2.0 (November 2026)
 
 Archived at Zenodo: https://doi.org/10.5281/zenodo.24323835

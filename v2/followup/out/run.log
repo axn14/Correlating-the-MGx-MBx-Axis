@@ -1,0 +1,33 @@
+gene matrix (277, 1154), background (277, 5705)  [17s]
+  C00049_Asp                     stage genes    -  (not extracted)     | guild 124 rho +0.019 p 0.896
+  C00065_Ser                     stage genes    -  (not extracted)     | guild 119 rho +0.022 p 0.904
+  C00077_Ornithine               a_pri genes  372 rho -0.025 p 0.828 | guild  56 rho +0.065 p 0.434
+  C00079_Phe                     stage genes    -  (not extracted)     | guild  51 rho +0.102 p 0.389
+  C00082_Tyr                     stage genes    -  (not extracted)     | guild  31 rho +0.202 p 0.013
+  C00123_Leu                     stage genes    -  (not extracted)     | guild  26 rho +0.148 p 0.110
+  C00134_Putrescine              a_pri genes  169 rho +0.227 p 0.016 | guild  20 rho +0.094 p 0.624
+  C00179_Agmatine                a_pri genes  285 rho +0.126 p 0.541 | guild  60 rho -0.197 p 0.065
+  C00183_Val                     stage genes    -  (not extracted)     | guild   6 rho +0.210 p 0.049
+  C00263_Homoserine              stage genes    -  (not extracted)     | guild 113 rho -0.066 p 0.446
+  C00327_Citrulline              stage genes    -  (not extracted)     | guild  88 rho -0.000 p 1.000
+  C00334_GABA                    a_pri genes  108 rho -0.049 p 0.583 | guild  41 rho -0.114 p 0.382
+  C00364_dTMP                    stage genes    -  (not extracted)     | guild 116 rho -0.013 p 0.925
+  C00386_Carnosine               stage genes    -  (not extracted)     | guild   6 rho +0.008 p 0.960
+  C00612_N1-Acetylspermidine     stage genes    -  (not extracted)     | guild  23 rho +0.008 p 0.945
+  C00624_N-Acetylglutamate       a_pri genes  443 rho -0.122 p 0.404 | guild  67 rho -0.242 p 0.200
+  C00630_Isobutyryl CoA          stage genes    -  (not extracted)     | guild 106 rho -0.042 p 0.680
+  C00785_Urocanate               stage genes    -  (not extracted)     | guild  47 rho +0.164 p 0.204
+  C00860_Histidinol              stage genes    -  (not extracted)     | guild  56 rho -0.173 p 0.066
+  C00993_Ala-Ala                 stage genes    -  (not extracted)     | guild 120 rho +0.029 p 0.713
+  C01672_Cadaverine              a_pri genes  146 rho +0.162 p 0.051 | guild  12 rho +0.156 p 0.282
+{
+ "B": 1000,
+ "seed": 20261223,
+ "n_targets_gene": 8,
+ "n_targets_guild": 21,
+ "guild_crc_targets": 15,
+ "gene_sig_null_q05": 0,
+ "guild_sig_null_q05": 0,
+ "gene_sig_t_q05_only": 4,
+ "runtime_s": 100.4
+}

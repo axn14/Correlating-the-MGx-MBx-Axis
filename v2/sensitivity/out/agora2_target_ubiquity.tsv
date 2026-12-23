@@ -1,0 +1,46 @@
+kegg	target	label	ecs_current_route	n_ecs_fixed_parser	ecs_added_by_fix	genome_ubiquity_all_models	unique_species_with_model	genome_ubiquity_unique_species	analysed500_unique_with_model	genome_ubiquity_analysed500_unique
+C00025	Glu	a_priori_class		51	1.4.1.13;1.4.1.4;1.4.7.1;1.5.1.12;2.1.2.5;2.3.1.35;2.3.2.2;2.4.2.14;2.6.1.1;2.6.1.11;2.6.1.13;2.6.1.16;2.6.1.17;2.6.1.19;2.6.1.2;2.6.1.29;2.6.1.3;2.6.1.39;2.6.1.42;2.6.1.48;2.6.1.5;2.6.1.52;2.6.1.57;2.6.1.58;2.6.1.6;2.6.1.67;2.6.1.81;2.6.1.83;2.6.1.85;2.6.1.9;3.4.11.23;3.4.19.14;3.5.1.2;3.5.1.38;3.5.1.68;3.5.1.96;3.5.2.9;3.5.3.8;4.1.3.27;4.3.1.4;4.3.3.6;5.1.1.3;6.3.4.2;6.3.5.1;6.3.5.10;6.3.5.11;6.3.5.2;6.3.5.3;6.3.5.4;6.3.5.5;6.3.5.9	1.0	181	1.0	46	1.0
+C00047	Lys	a_priori_class		3	3.5.1.12;4.1.1.20;5.4.3.2	0.8819	181	0.8619	46	0.8696
+C00049	Asp	stage_associated	1.3.99.3;2.6.1.1;2.6.1.57;2.7.2.4;3.4.11.23;3.5.1.15;3.5.1.38;6.3.4.5	8		0.9993	181	1.0	46	1.0
+C00062	Arg	a_priori_class	4.3.2.1	2	2.1.4.1	0.8999	181	0.895	46	0.9565
+C00065	Ser	stage_associated	1.4.1.7;2.1.2.1;2.6.1.51;3.1.3.3;4.2.1.20	5		0.984	181	0.989	46	1.0
+C00077	Ornithine	a_priori_class	2.3.1.35;3.5.1.16;3.5.3.1	6	2.1.3.3;2.1.4.1;3.5.1.14	0.9131	181	0.8674	46	0.913
+C00078	Trp	a_priori_class		2	4.1.99.1;4.2.1.20	0.7714	181	0.7072	46	0.8478
+C00079	Phe	stage_associated	3.4.11.2;4.2.1.51	8	2.6.1.1;2.6.1.42;2.6.1.5;2.6.1.57;2.6.1.58;2.6.1.9	0.9993	181	1.0	46	1.0
+C00082	Tyr	stage_associated	1.14.16.1;1.3.1.43;1.3.1.78;3.4.11.23	8	2.6.1.1;2.6.1.5;2.6.1.57;2.6.1.9	0.9993	181	1.0	46	1.0
+C00123	Leu	stage_associated	1.4.1.9;3.4.11.2;3.4.11.23	6	2.6.1.42;2.6.1.6;2.6.1.67	1.0	181	1.0	46	1.0
+C00134	Putrescine	a_priori_class	3.5.1.53;3.5.3.11;4.1.1.17	3		0.7867	181	0.7956	46	0.9565
+C00135	His	a_priori_class		2	1.1.1.23;3.4.11.23	0.9993	181	1.0	46	1.0
+C00179	Agmatine	a_priori_class	4.1.1.19	1		0.6289	181	0.663	46	0.7391
+C00183	Val	stage_associated	1.4.1.23;2.6.1.66	4	2.6.1.42;2.6.1.6	0.8999	181	0.8619	46	0.913
+C00263	Homoserine	stage_associated	1.1.1.3;2.3.1.31	2		0.9159	181	0.8785	46	0.8913
+C00315	Spermidine	a_priori_class	2.5.1.16;4.1.1.96	2	3.5.1.78	0.5539	181	0.453	46	0.6957
+C00327	Citrulline	stage_associated	1.14.13.165;2.1.3.3;3.5.3.18;3.5.3.6;6.3.4.5	5		0.8541	181	0.8122	46	0.8913
+C00334	GABA	a_priori_class	4.1.1.15	4	1.2.1.19;1.2.1.3;2.6.1.19	0.7943	181	0.8122	46	0.8261
+C00364	dTMP	stage_associated	2.1.1.148;2.1.1.45;2.7.1.21;3.6.1.19	5	2.7.1.145	1.0	181	1.0	46	1.0
+C00386	Carnosine	stage_associated	3.4.11.23	1		0.9993	181	1.0	46	1.0
+C00388	Histamine	a_priori_class	4.1.1.22	2	4.1.1.28	0.1855	181	0.1657	46	0.2609
+C00398	Tryptamine	a_priori_class	4.1.1.105	1	4.1.1.28	0.2154	181	0.1602	46	0.2609
+C00483	Tyramine	a_priori_class	4.1.1.25;4.1.1.28	2		0.0577	181	0.0387	46	0.0435
+C00612	N1-Acetylspermidine	stage_associated	2.3.1.57	1		0.205	181	0.2431	46	0.2609
+C00624	N-Acetylglutamate	a_priori_class	2.3.1.1	2	2.3.1.35	0.7352	181	0.7072	46	0.7826
+C00628	2,5-Dihydroxybenzoate	stage_associated	1.2.3.1	1		0.0222	181	0.0055	46	0.0217
+C00630	Isobutyryl CoA	stage_associated	1.2.1.25;2.3.1.168;2.3.1.180;6.2.1.3	7	1.3.8.1;1.3.8.7;1.3.99.12	0.8819	181	0.884	46	0.8696
+C00750	Spermine	a_priori_class	2.5.1.22	2	2.5.1.16	0.0049	181	0.011	46	0.0
+C00785	Urocanate	stage_associated	4.3.1.3	1		0.3961	181	0.3702	46	0.3261
+C00860	Histidinol	stage_associated	3.1.3.15	1		0.7366	181	0.7238	46	0.8043
+C00993	Ala-Ala	stage_associated	6.3.2.4	1		0.9917	181	1.0	46	1.0
+C01015	Hydroxyproline	stage_associated		0		0.0	181	0.0	46	0.0
+C01026	N,N-Dimethylglycine	stage_associated		0		0.0	181	0.0	46	0.0
+C01046	N-Methylglutamate	stage_associated		0		0.0	181	0.0	46	0.0
+C01672	Cadaverine	a_priori_class	4.1.1.18	1		0.5177	181	0.547	46	0.6522
+C02567	N1-Acetylspermine	stage_associated		0		0.0	181	0.0	46	0.0
+C02614	Citramalate	stage_associated		0		0.0	181	0.0	46	0.0
+C02997	N-Acetylhistidine	stage_associated		0		0.0	181	0.0	46	0.0
+C03570	Mannosamine	stage_associated		0		0.0	181	0.0	46	0.0
+C03793	N6,N6,N6-Trimethyllysine	stage_associated		0		0.0	181	0.0	46	0.0
+C04259	N-alpha,N-alpha-Dimethylhistidine	stage_associated		0		0.0	181	0.0	46	0.0
+C05127	1-Methylhistamine	stage_associated		0		0.0	181	0.0	46	0.0
+C05135	4-(beta-Acetylaminoethyl)imidazole	stage_associated		0		0.0	181	0.0	46	0.0
+C05332	Phenethylamine	a_priori_class	4.1.1.105;4.1.1.28	2	4.1.1.53	0.2161	181	0.1657	46	0.2609
+C16741	5-Hydroxylysine	stage_associated	2.7.1.81	1		0.0056	181	0.011	46	0.0435

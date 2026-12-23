@@ -1,0 +1,14 @@
+  200/1000  [26 s]
+  400/1000  [32 s]
+  600/1000  [38 s]
+  800/1000  [44 s]
+  1000/1000  [51 s]
+prevalence tertile cut points (share of 277): [0.643 0.87 ]
+permuted groups: {'R': 47, 'G': 61, 'M': 27, 'X': 111}
+                      statistic  observed  strat_null_mean  strat_lo95  strat_hi95  strat_p  strat_false_share  unstrat_null_mean  unstrat_p
+             supported_plus_all        82            48.16        40.0        56.0   0.0010              0.587              45.05     0.0010
+                 conclusive_all         1             0.25         0.0         2.0   0.2288              0.254               0.28     0.2637
+  supported_plus_a_priori_class        75            43.51        36.0        51.0   0.0010              0.580              40.98     0.0010
+      conclusive_a_priori_class         1             0.25         0.0         2.0   0.2288              0.254               0.26     0.2468
+supported_plus_stage_associated         7             4.66         2.0         8.0   0.1249              0.665               4.07     0.0669
+    conclusive_stage_associated         0             0.00         0.0         0.0   1.0000                NaN               0.02     1.0000

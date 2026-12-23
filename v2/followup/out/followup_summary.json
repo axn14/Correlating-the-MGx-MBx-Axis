@@ -1,0 +1,11 @@
+{
+ "B": 1000,
+ "seed": 20261223,
+ "n_targets_gene": 8,
+ "n_targets_guild": 21,
+ "guild_crc_targets": 15,
+ "gene_sig_null_q05": 0,
+ "guild_sig_null_q05": 0,
+ "gene_sig_t_q05_only": 4,
+ "runtime_s": 100.4
+}

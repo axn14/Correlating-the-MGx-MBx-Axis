@@ -1,0 +1,31 @@
+kegg	target	label	base_rate_216	base_rate_analysed_48	ratio	gated_216	gated_analysed_48
+C00049	C00049_Asp	stage_associated	0.2685	0.4583	1.7069	True	True
+C00062	C00062_Arg	a_priori_class	0.0	0.0		False	False
+C00065	C00065_Ser	stage_associated	0.2685	0.4792	1.7845	True	True
+C00077	C00077_Ornithine	a_priori_class	0.1204	0.2292	1.9038	False	True
+C00079	C00079_Phe	stage_associated	0.0787	0.2083	2.6471	False	True
+C00082	C00082_Tyr	stage_associated	0.0463	0.0417	0.9	False	False
+C00123	C00123_Leu	stage_associated	0.0185	0.0625	3.375	False	False
+C00134	C00134_Putrescine	a_priori_class	0.0139	0.0417	3.0	False	False
+C00179	C00179_Agmatine	a_priori_class	0.1296	0.125	0.9643	False	False
+C00183	C00183_Val	stage_associated	0.0046	0.0208	4.5	False	False
+C00263	C00263_Homoserine	stage_associated	0.2407	0.3958	1.6442	True	True
+C00315	C00315_Spermidine	a_priori_class	0.0	0.0		False	False
+C00327	C00327_Citrulline	stage_associated	0.1852	0.3958	2.1375	False	True
+C00334	C00334_GABA	a_priori_class	0.1111	0.1042	0.9375	False	False
+C00364	C00364_dTMP	stage_associated	0.2546	0.4375	1.7182	True	True
+C00386	C00386_Carnosine	stage_associated	0.0	0.0		False	False
+C00388	C00388_Histamine	a_priori_class	0.0	0.0		False	False
+C00398	C00398_Tryptamine	a_priori_class	0.0046	0.0208	4.5	False	False
+C00483	C00483_Tyramine	a_priori_class	0.0	0.0		False	False
+C00612	C00612_N1-Acetylspermidine	stage_associated	0.037	0.0417	1.125	False	False
+C00624	C00624_N-Acetylglutamate	a_priori_class	0.125	0.25	2.0	False	True
+C00628	C00628_2,5-Dihydroxybenzoate	stage_associated	0.0	0.0		False	False
+C00630	C00630_Isobutyryl CoA	stage_associated	0.2269	0.3542	1.5612	True	True
+C00750	C00750_Spermine	a_priori_class	0.0	0.0		False	False
+C00785	C00785_Urocanate	stage_associated	0.0787	0.0417	0.5294	False	False
+C00860	C00860_Histidinol	stage_associated	0.1389	0.125	0.9	False	False
+C00993	C00993_Ala-Ala	stage_associated	0.25	0.4167	1.6667	True	True
+C01672	C01672_Cadaverine	a_priori_class	0.0139	0.0417	3.0	False	False
+C05332	C05332_Phenethylamine	a_priori_class	0.0046	0.0208	4.5	False	False
+C16741	C16741_5-Hydroxylysine	stage_associated	0.0	0.0		False	False

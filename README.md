@@ -1,15 +1,20 @@
-# Microbial sources of CRC-associated faecal metabolites (v2.0)
+# Microbial sources of CRC-associated faecal metabolites (v2.1)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24323834.svg)](https://doi.org/10.5281/zenodo.24323834)
 
 This repository asks which gut bacteria produce the faecal metabolites that distinguish
 colorectal cancer (CRC) from health. It uses public paired metagenome and metabolome data
-and an evidence standard that was written down before its results existed.
+and an evidence standard written down in `v2/CONTRACTS.md`. Most of that standard was fixed
+before the results it governs, but not all of it: the primary form of the base-rate gate and
+several other rules were set after the relevant results had been seen. Each rule is dated
+against the results it governs in the manuscript's Additional file 1, and the commit history
+here is the record behind it.
 
-Version 2.0 replaces the thesis pipeline (tag `v1.0-thesis`). The two versions reach
-different conclusions. [CHANGELOG.md](CHANGELOG.md) explains every change, and the
-[wiki](../../wiki) page "What changed in v2.0" explains why the earlier results should not
-be used.
+Version 2.0 replaced the thesis pipeline (tag `v1.0-thesis`); the two reach different
+conclusions. Version 2.1 adds the post hoc analyses, the non-voting benchmark and an
+exploratory follow-up, and changes which tier count is reported as primary.
+[CHANGELOG.md](CHANGELOG.md) explains every change, and the [wiki](../../wiki) page
+"What changed in v2.0" explains why the v1 results should not be used.
 
 ## What the analysis found
 
@@ -20,14 +25,24 @@ from advanced CRC, or adenoma from health.
 We tested 4,293 species–metabolite pairs on 47 target metabolites against five independent
 classes of evidence (association, reference genome, gene reads in the patients' own
 metagenomes, community metabolic models, and replication in a second cohort). A class counts
-once however many tools it contains. 82 pairs met the Supported tier or better, and 1 met
-every criterion (*Veillonella atypica* and putrescine).
+once however many tools it contains, and a source that calls more than a fifth of a target's
+assessable pairs cannot support that target.
 
-Shuffling each class within its metabolite produces about 45 such pairs by chance, so about
-half of that tier is expected without any real agreement. For the 30 CRC-associated
-metabolites, Supported links did not exceed chance. The links the standard does recover,
-such as *Ruminococcus gnavus* and tryptamine, are cases where the gene evidence points to a
-single species, and they match published biochemistry.
+Applying that gate to every source, as the standard states it, **13 pairs reach the Supported
+tier and none reaches the top tier**. Shuffling each class within its metabolite produces 5.01
+such pairs by chance (95% interval 2 to 9), so about two fifths of the tier is expected without
+any real agreement. Six of the 13 rest on association and replication alone, which cannot
+distinguish production from uptake.
+
+The pipeline as it was implemented gated only three of the five sources per target, which gives
+82 Supported pairs against 45 expected, and one pair at the top tier (*Veillonella atypica* with
+putrescine). Under the gate as stated that pair keeps gene evidence only. Both counts are
+reported, and the choice to make the stated gate primary was made after the results were known.
+
+For the 30 CRC-associated metabolites, 4 links survive against 1.59 expected, too few for the
+null to resolve. Against eight literature-defined producer pairs the standard recovers three,
+all of which had been examined before the set was fixed, and none of the five added without
+consulting their tier.
 
 The short version: with current public data, the faecal metabolites that mark CRC cannot be
 traced to a microbial producer above chance. The [wiki](../../wiki) explains why, target by
@@ -81,6 +96,8 @@ preliminary. Earlier summaries of this work, including the 2026 MSc thesis, repo
 Please cite the release you used and the original data publications: Yachida et al. 2019,
 Erawijantari et al. 2020, Sinha et al. 2016 and Kim et al. 2020.
 
+- v2.1: Nair A. Correlating-the-MGx-MBx-Axis, version 2.1. Zenodo; 2026.
+  [DOI assigned when this release is archived]
 - v2.0: Nair A. Correlating-the-MGx-MBx-Axis, version 2.0. Zenodo; 2026.
   https://doi.org/10.5281/zenodo.24323835
 - All versions (resolves to the latest release): https://doi.org/10.5281/zenodo.24323834

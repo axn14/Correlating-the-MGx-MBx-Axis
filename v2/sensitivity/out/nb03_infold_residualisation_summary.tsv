@@ -1,0 +1,19 @@
+	value
+n_targets	47
+n_q_lt_0.05	41
+delta_mean	-0.003158819973901878
+delta_median	-0.004148822806458008
+delta_min	-0.08030589829801649
+delta_max	0.04430008962028664
+delta_mean_q_lt_0.05	-0.004820547571075249
+delta_median_q_lt_0.05	-0.004170771756978553
+n_delta_below_-0.02	10
+hardware_gap_mean_abs	0.011145084511345908
+hardware_gap_max_abs	0.04108087679516248
+auc_infold_mean	0.6606078450845565
+auc_asrun_here_mean	0.6637666650584584
+unattributable_run	8
+unattributable_asrun_here	8
+unattributable_infold	8
+newly_unattributable_infold_q_lt_0.05	
+runtime_s	2188

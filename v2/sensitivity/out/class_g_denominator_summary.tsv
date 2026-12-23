@@ -1,0 +1,4 @@
+rule	n_unique_species	targets_G_gated	n_targets_G_gated	pairs	G_supported_pairs	Supported_plus	Supported_plus_CRC_associated	Conclusive	Supported	Single_class	Observational_only	Unsupported	Conclusive_pairs	targets_newly_gated	targets_newly_ungated
+as_run_216	216	C00049;C00065;C00263;C00364;C00630;C00993	6	4293	22	82	7	1	81	175	756	3280	Veillonella atypica -> C00134_Putrescine		
+analysed_regate_all	48	C00049;C00065;C00077;C00079;C00263;C00327;C00364;C00624;C00630;C00993	10	4293	9	76	4	1	75	169	762	3286	Veillonella atypica -> C00134_Putrescine	C00077;C00079;C00327;C00624	
+analysed_newly_gated_off	48	C00049;C00065;C00077;C00079;C00263;C00327;C00364;C00624;C00630;C00993	10	4293	9	76	4	1	75	169	762	3286	Veillonella atypica -> C00134_Putrescine	C00077;C00079;C00327;C00624	

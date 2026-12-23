@@ -1,0 +1,195 @@
+== job 27629674 on nid001001 at 2026-11-17 17:53:35Z
+[18:53:36] MelonnPan outputs already present: skipping MelonnPan
+Registered S3 method overwritten by 'hoardr':
+  method           from
+  print.cache_info httr
+[18:53:45] installing: biomartr, devtools
+Warning: dependency ‘biomaRt’ is not available
+also installing the dependencies ‘sass’, ‘shiny’, ‘bslib’, ‘ragg’, ‘rmarkdown’, ‘htmlwidgets’, ‘fs’, ‘usethis’, ‘miniUI’, ‘pkgdown’, ‘pkgload’, ‘profvis’, ‘roxygen2’, ‘testthat’
+
+trying URL 'https://cloud.r-project.org/src/contrib/sass_0.4.10.tar.gz'
+Content type 'application/x-gzip' length 3025163 bytes (2.9 MB)
+==================================================
+downloaded 2.9 MB
+
+trying URL 'https://cloud.r-project.org/src/contrib/shiny_1.14.0.tar.gz'
+Content type 'application/x-gzip' length 2739936 bytes (2.6 MB)
+==================================================
+downloaded 2.6 MB
+
+trying URL 'https://cloud.r-project.org/src/contrib/bslib_0.12.0.tar.gz'
+Content type 'application/x-gzip' length 5847376 bytes (5.6 MB)
+==================================================
+downloaded 5.6 MB
+
+trying URL 'https://cloud.r-project.org/src/contrib/ragg_1.5.2.tar.gz'
+Content type 'application/x-gzip' length 438353 bytes (428 KB)
+==================================================
+downloaded 428 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/rmarkdown_2.32.tar.gz'
+Content type 'application/x-gzip' length 2193865 bytes (2.1 MB)
+==================================================
+downloaded 2.1 MB
+
+trying URL 'https://cloud.r-project.org/src/contrib/htmlwidgets_1.6.4.tar.gz'
+Content type 'application/x-gzip' length 868895 bytes (848 KB)
+==================================================
+downloaded 848 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/fs_2.1.0.tar.gz'
+Content type 'application/x-gzip' length 1471347 bytes (1.4 MB)
+==================================================
+downloaded 1.4 MB
+
+trying URL 'https://cloud.r-project.org/src/contrib/usethis_3.2.2.tar.gz'
+Content type 'application/x-gzip' length 414329 bytes (404 KB)
+==================================================
+downloaded 404 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/miniUI_0.1.2.tar.gz'
+Content type 'application/x-gzip' length 100855 bytes (98 KB)
+==================================================
+downloaded 98 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/pkgdown_2.2.1.tar.gz'
+Content type 'application/x-gzip' length 1281928 bytes (1.2 MB)
+==================================================
+downloaded 1.2 MB
+
+trying URL 'https://cloud.r-project.org/src/contrib/pkgload_1.5.3.tar.gz'
+Content type 'application/x-gzip' length 89069 bytes (86 KB)
+==================================================
+downloaded 86 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/profvis_0.4.0.tar.gz'
+Content type 'application/x-gzip' length 301123 bytes (294 KB)
+==================================================
+downloaded 294 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/roxygen2_8.1.1.tar.gz'
+Content type 'application/x-gzip' length 376496 bytes (367 KB)
+==================================================
+downloaded 367 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/testthat_3.3.2.tar.gz'
+Content type 'application/x-gzip' length 834043 bytes (814 KB)
+==================================================
+downloaded 814 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/biomartr_1.0.7.tar.gz'
+Content type 'application/x-gzip' length 314254 bytes (306 KB)
+==================================================
+downloaded 306 KB
+
+trying URL 'https://cloud.r-project.org/src/contrib/devtools_2.5.2.tar.gz'
+Content type 'application/x-gzip' length 412614 bytes (402 KB)
+==================================================
+downloaded 402 KB
+
+begin installing package ‘ragg’
+begin installing package ‘fs’
+make: *** [Makefile:11: fs.ts] Error 1
+make: *** [Makefile:6: ragg.ts] Error 1
+make: Target 'all' not remade because of errors.
+* installing *source* package ‘ragg’ ...
+** package ‘ragg’ successfully unpacked and MD5 sums checked
+** using staged installation
+Package libwebp was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libwebp.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libwebp' found
+Package libwebpmux was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libwebpmux.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libwebpmux' found
+Package libwebp was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libwebp.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libwebp' found
+Package libwebpmux was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libwebpmux.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libwebpmux' found
+Using PKG_CFLAGS=
+Using PKG_LIBS=-lfreetype -lpng16 -ltiff -lz -ljpeg -lbz2 -lwebp -lwebpmux
+-----------------------------[ ANTICONF ]-------------------------------
+Configuration failed to find one of freetype2 libpng libtiff-4 libjpeg libwebp libwebpmux. Try installing:
+ * deb: libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev libwebp-dev (Debian, Ubuntu, etc)
+ * rpm: freetype-devel libpng-devel libtiff-devel libjpeg-devel libwebp-devel (Fedora, CentOS, RHEL)
+ * apk: harfbuzz-dev fribidi-dev (Alpine)
+ * brew: freetype libpng libtiff zlib libjpeg-turbo webp (OSX)
+If freetype2 libpng libtiff-4 libjpeg libwebp libwebpmux is already installed, check that 'pkg-config' is in your
+PATH and PKG_CONFIG_PATH contains a freetype2 libpng libtiff-4 libjpeg libwebp libwebpmux.pc file. If pkg-config
+is unavailable you can set INCLUDE_DIR and LIB_DIR manually via:
+R CMD INSTALL --configure-vars='INCLUDE_DIR=... LIB_DIR=...'
+-------------------------- [ERROR MESSAGE] ---------------------------
+<stdin>:1:10: fatal error: ft2build.h: No such file or directory
+compilation terminated.
+--------------------------------------------------------------------
+ERROR: configuration failed for package ‘ragg’
+* removing ‘/cfs/klemming/projects/supr/naiss2024-6-169/andnair/benchmark/Rlib/ragg’
+* installing *source* package ‘fs’ ...
+** package ‘fs’ successfully unpacked and MD5 sums checked
+** using staged installation
+Package libuv was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libuv.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libuv' found
+Using PKG_CFLAGS=
+Using PKG_LIBS=-luv
+--------------------------- [CONFIGURE] --------------------------------
+Configuration failed because libuv was not found. Try installing:
+ * deb: libuv1-dev (Debian, Ubuntu, etc)
+ * rpm: libuv-devel (Fedora, EPEL)
+ * brew: libuv (OSX)
+Alternatively set environment variable USE_BUNDLED_LIBUV=1 to build a static
+version of libuv that is included with this package.
+-------------------------- [ERROR MESSAGE] ---------------------------
+<stdin>:1:10: fatal error: uv.h: No such file or directory
+compilation terminated.
+--------------------------------------------------------------------
+ERROR: configuration failed for package ‘fs’
+* removing ‘/cfs/klemming/projects/supr/naiss2024-6-169/andnair/benchmark/Rlib/fs’
+
+The downloaded source packages are in
+	‘/cfs/klemming/scratch/a/andnair/tmp/RtmpBysgMH/downloaded_packages’
+[18:54:01] MIMOSA2: config
+             V1                         V2
+         <char>                     <char>
+1:        file1 inputs/mimosa2_species.tsv
+2:        file2    inputs/mimosa2_mets.tsv
+3:   file1_type   Sequence variants (ASVs)
+4:  ref_choices   AGORA genomes and models
+5:  data_prefix                    inputs/
+6:  manualAGORA                       TRUE
+7:    rankBased                       TRUE
+8:      metType          KEGG Compound IDs
+9: compare_only                      FALSE
+Building community metabolic network model
+Will use rank-based/robust regression
+Regression type is rfit
+Manual AGORA models
+Calculating community metabolic potential scores and fitting metabolite models
+Calculating taxa contributions to metabolites
+Analyzing contributors to 6 metabolites with a model p-value less than 0.2
+93 taxa for compound C00025[e] 
+Running  300  permutations for metabolite  C00025[e] 
+2 taxa for compound C00065[e] 
+Running  2  permutations for metabolite  C00065[e] 
+21 taxa for compound C00078[e] 
+Running  105  permutations for metabolite  C00078[e] 
+35 taxa for compound C00135[e] 
+Running  175  permutations for metabolite  C00135[e] 
+158 taxa for compound C00315[e] 
+Running  300  permutations for metabolite  C00315[e] 
+3 taxa for compound C00334[e] 
+Running  6  permutations for metabolite  C00334[e] 
+Contribution calculation time: 51.4019093513489
+Summarizing results
+[18:56:47] MIMOSA2 returned: varShares, modelData, networkData, newSpecies, newMets, CMPScores, analysisSummary, configs
+Warning message:
+In install.packages(miss, lib = lib) : installation of 16 packages failed:
+  ‘ragg’, ‘fs’, ‘sass’, ‘usethis’, ‘pkgload’, ‘biomartr’, ‘bslib’, ‘roxygen2’, ‘testthat’, ‘shiny’, ‘rmarkdown’, ‘htmlwidgets’, ‘miniUI’, ‘pkgdown’, ‘profvis’, ‘devtools’
+[18:56:50] finished: melonnpan=TRUE mimosa2=TRUE
+== Rscript exited 0 after 3 min

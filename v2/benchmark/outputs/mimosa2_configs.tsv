@@ -1,0 +1,14 @@
+V1	V2
+file1	inputs/mimosa2_species.tsv
+file2	inputs/mimosa2_mets.tsv
+file1_type	Sequence variants (ASVs)
+ref_choices	AGORA genomes and models
+data_prefix	inputs/
+manualAGORA	TRUE
+rankBased	TRUE
+metType	KEGG Compound IDs
+compare_only	FALSE
+kegg_prefix	inputs//KEGG/
+simThreshold	0.99
+vsearch_path	vsearch
+netAdd	FALSE

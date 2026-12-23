@@ -1,0 +1,13 @@
+rule	statistic	observed	null_mean	null_lo95	null_hi95	p_empirical
+primary	supported_plus_all	13	5.01	2.0	9.0	0.001
+primary	conclusive_all	0	0.01	0.0	0.0	1.0
+primary	supported_plus_a_priori_class	9	3.42	1.0	7.0	0.002
+primary	conclusive_a_priori_class	0	0.0	0.0	0.0	1.0
+primary	supported_plus_stage_associated	4	1.59	0.0	4.0	0.0549
+primary	conclusive_stage_associated	0	0.01	0.0	0.0	1.0
+primary_genome_gate	supported_plus_all	9	2.71	0.0	6.0	0.001
+primary_genome_gate	conclusive_all	0	0.0	0.0	0.0	1.0
+primary_genome_gate	supported_plus_a_priori_class	7	2.13	0.0	5.0	0.001
+primary_genome_gate	conclusive_a_priori_class	0	0.0	0.0	0.0	1.0
+primary_genome_gate	supported_plus_stage_associated	2	0.59	0.0	2.0	0.1139
+primary_genome_gate	conclusive_stage_associated	0	0.0	0.0	0.0	1.0

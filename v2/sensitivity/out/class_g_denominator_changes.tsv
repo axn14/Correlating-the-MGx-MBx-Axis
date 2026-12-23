@@ -1,0 +1,27 @@
+rule	Species	Metabolite	Target_label	Classes_supporting	Tier_class_as_run	Tier_class_analysed	fell_from_Supported_plus
+analysed_regate_all	Clostridium_A leptum	C00624_N-Acetylglutamate	a_priori_class	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_regate_all	Alistipes_A indistinctus	C00327_Citrulline	stage_associated	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_regate_all	Alistipes onderdonkii	C00327_Citrulline	stage_associated	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_regate_all	Ruminococcus_D bicirculans	C00624_N-Acetylglutamate	a_priori_class	OGX	Supported (3/3 classes: OGX)	Supported (2/3 classes: OX)	False
+analysed_regate_all	Erysipelatoclostridium ramosum	C00624_N-Acetylglutamate	a_priori_class	G	Single-class (1/3 classes: G)	Unsupported (0/3 classes: -)	False
+analysed_regate_all	Ruminococcus_B gnavus	C00079_Phe	stage_associated	OG	Supported (2/4 classes: OG)	Observational only (1/4 classes: O)	True
+analysed_regate_all	Ruminococcus_B gnavus	C00077_Ornithine	a_priori_class	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_regate_all	Eubacterium_G ventriosum	C00624_N-Acetylglutamate	a_priori_class	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_regate_all	Clostridium_A leptum	C00079_Phe	stage_associated	G	Single-class (1/4 classes: G)	Unsupported (0/4 classes: -)	False
+analysed_regate_all	Ruminococcus_B gnavus	C00624_N-Acetylglutamate	a_priori_class	G	Single-class (1/3 classes: G)	Unsupported (0/3 classes: -)	False
+analysed_regate_all	Klebsiella pneumoniae	C00079_Phe	stage_associated	G	Single-class (1/4 classes: G)	Unsupported (0/4 classes: -)	False
+analysed_regate_all	Ruminococcus_D bicirculans	C00079_Phe	stage_associated	G	Single-class (1/4 classes: G)	Unsupported (0/4 classes: -)	False
+analysed_regate_all	Klebsiella pneumoniae	C00624_N-Acetylglutamate	a_priori_class	G	Single-class (1/3 classes: G)	Unsupported (0/3 classes: -)	False
+analysed_newly_gated_off	Clostridium_A leptum	C00624_N-Acetylglutamate	a_priori_class	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_newly_gated_off	Alistipes_A indistinctus	C00327_Citrulline	stage_associated	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_newly_gated_off	Alistipes onderdonkii	C00327_Citrulline	stage_associated	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_newly_gated_off	Ruminococcus_D bicirculans	C00624_N-Acetylglutamate	a_priori_class	OGX	Supported (3/3 classes: OGX)	Supported (2/3 classes: OX)	False
+analysed_newly_gated_off	Erysipelatoclostridium ramosum	C00624_N-Acetylglutamate	a_priori_class	G	Single-class (1/3 classes: G)	Unsupported (0/3 classes: -)	False
+analysed_newly_gated_off	Ruminococcus_B gnavus	C00079_Phe	stage_associated	OG	Supported (2/4 classes: OG)	Observational only (1/4 classes: O)	True
+analysed_newly_gated_off	Ruminococcus_B gnavus	C00077_Ornithine	a_priori_class	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_newly_gated_off	Eubacterium_G ventriosum	C00624_N-Acetylglutamate	a_priori_class	OG	Supported (2/3 classes: OG)	Observational only (1/3 classes: O)	True
+analysed_newly_gated_off	Clostridium_A leptum	C00079_Phe	stage_associated	G	Single-class (1/4 classes: G)	Unsupported (0/4 classes: -)	False
+analysed_newly_gated_off	Ruminococcus_B gnavus	C00624_N-Acetylglutamate	a_priori_class	G	Single-class (1/3 classes: G)	Unsupported (0/3 classes: -)	False
+analysed_newly_gated_off	Klebsiella pneumoniae	C00079_Phe	stage_associated	G	Single-class (1/4 classes: G)	Unsupported (0/4 classes: -)	False
+analysed_newly_gated_off	Ruminococcus_D bicirculans	C00079_Phe	stage_associated	G	Single-class (1/4 classes: G)	Unsupported (0/4 classes: -)	False
+analysed_newly_gated_off	Klebsiella pneumoniae	C00624_N-Acetylglutamate	a_priori_class	G	Single-class (1/3 classes: G)	Unsupported (0/3 classes: -)	False

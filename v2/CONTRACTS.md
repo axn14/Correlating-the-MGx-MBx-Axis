@@ -748,6 +748,117 @@ run `20261112T100147Z_fb7bf68`. Neither changes a tier. Code is in `v2/calibrati
        their own effect sizes predict**, which points to cohort-specific or inflated Yachida
        associations. It is reported as that.
 
+### 5d-vii. MelonnPan and MIMOSA2 as a benchmark (v2.7, 2026-11-17)
+**Why.** Amir asked on 15 July 2026 for a comparison with MIMOSA2 and MelonnPan ("every
+reviewer will ask"). §5d-iii dropped them as evidence sources, because each falls in a class
+that is already populated, and that stays true: **neither tool changes a tier.** They are run
+here as a benchmark, reported in the supplement. This design is written before either tool has
+been installed or run. Code is in `v2/benchmark/`; it runs on Dardel with `cray-R/4.4.0`.
+
+1. **Data, both tools.**
+   - The Yachida primary set (n = 277) and the registry's targets.
+   - MIMOSA2 needs KEGG identifiers, so it covers only the 45 targets that have one.
+2. **MelonnPan** (biobakery/melonnpan, `melonnpan.train`, package defaults):
+   - alpha grid 0.05 to 0.95, 10-fold internal CV, `lambda.1se`, Spearman, BH, q < 0.05, seed
+     1234;
+   - predictors: relative abundances of the 500 filtered species, closed over those 500
+     (default rank-based inverse-normal transform);
+   - response: the PQN-normalised log10 metabolite values the pipeline uses, with
+     `no.transform.metab = TRUE`;
+   - outputs: per-target cross-validated Spearman ρ and q, and the weight matrix.
+3. **MIMOSA2** (borenstein-lab/MIMOSA2 v2.0.0, commit `581b307`), `manualAGORA` mode:
+   - The published tool accepts only 16S inputs or KEGG gene profiles, and KEGG reference data
+     require a licence. Species are therefore supplied directly as AGORA2 models, using the
+     MICOM mapping (`micom/out/cohort_species_agora2.tsv`, `in_agora2`). Abundances are relative
+     abundances from the same table, summed per model.
+   - Per-model networks are written by `benchmark/mimosa2_networks.py` from the 1,440 AGORA2
+     JSON reconstructions:
+     - one edge per (product, reactant) pair of every reaction, with exchange, demand and sink
+       reactions excluded;
+     - each metabolite named `<KEGG id>[<compartment>]` where annotated, otherwise its AGORA id;
+     - `Rev = 1` where lb < 0 < ub; a reaction that can only run in reverse is written in the
+       direction it can run.
+   - Metabolites are supplied as `<KEGG id>[e]` with the same PQN log10 values;
+     `rankBased = TRUE`.
+   - Outputs: per-target model fit and per-species contribution shares (`var_shares`).
+   - Methods will state this adaptation.
+4. **Comparisons, fixed now.**
+   - **B1 Prediction.** Count the targets MelonnPan predicts (q < 0.05) against the targets with
+     class-O predictive support. Report the Spearman correlation, across targets, between
+     MelonnPan's CV ρ and NB03's nested AUC.
+   - **B2 Species shortlists.** For each target, compare the species each tool names with our
+     candidate pairs and with our Supported-or-better links. Report overlap counts and Jaccard
+     per target and overall.
+     - MelonnPan names a species when its weight is positive.
+     - MIMOSA2 names a species when its contribution share is ≥ 0.05 for a target it fits
+       with q < 0.1.
+   - **B3 Independent confirmation.** Among pairs where class X (and separately class G) is
+     available, compare the replication (support) rate of pairs a tool names with pairs it does
+     not. Use Fisher's exact test and report the odds ratio. This asks whether a tool's calls
+     carry information that independent evidence confirms.
+   - **B4 Positive controls.** Does each tool name *R. gnavus* for tryptamine and phenethylamine,
+     and *V. atypica* for putrescine?
+5. **Reporting.** All of the above are descriptive. If a tool fails to run on these data, that
+   is reported with the error, not worked around after the fact.
+
+### 5d-viii. The base-rate gate on every source, and what X's base rate is (v2.8, 2026-12-18)
+
+**This amendment followed the results.** It was decided on 18 December 2026, after the run
+`20261112T100147Z_fb7bf68`, its class null (§5d-vi) and the 16 December critical review
+(`writeup/v3/critical_review_2026-12-16.md`, item A1) had all been read. It is not a rule fixed
+in advance, and the manuscript says so where it reports the primary count.
+
+**What the run did.** §7 (council D7) lets a source count toward a tier only where its base
+rate is ≤ `utils.EVIDENCE_MAX_BASE_RATE` = 0.2. The run applied that per target to classes R, G
+and M. It gave MOFA co-loading one metabolome-wide rate (0.135), so that member was never
+withheld (disclosed in v3). It did not gate class X at all (not disclosed in v3). The
+predictive member was not gated either; its per-target call rate never exceeds 0.19, so a gate
+would withhold nothing.
+
+**Decision (owner, 2026-12-18; option B of the revision plan, Phase 1).** It replaces the
+1 December decision to keep the as-run count as primary.
+1. **Primary tiers apply the 0.2 gate per target to every source**, MOFA co-loading and
+   class X included. Run `20261112T100147Z_fb7bf68` then gives 13 Supported-or-better links
+   (4 stage-associated, 0 Conclusive) against a chance expectation of 5.01 (95 % 2 to 9),
+   p = 0.001.
+2. **The as-run count is reported beside it as the implementation's result:** 82
+   Supported-or-better and 1 Conclusive, against 45.05 (36 to 54).
+3. **X's base rate is its significance rate.** That is the fraction of a target's X-available
+   pairs with Erawijantari BH q < 0.05, whatever the sign. There are two reasons:
+   - The gate discounts a source that is uninformative for a target because it calls most of
+     that target's candidates. For X the evidence *is* sign agreement with Yachida, so gating
+     on the support rate (same sign and q < 0.05) would withhold a target partly because it
+     replicates.
+   - The significance rate is invariant under the within-target permutation of §5d-vi, so the
+     null applies one gate in every draw.
+4. **The gated targets.** Two targets cross 0.2, and both readings give each the same rate:
+   - putrescine: 0.282, n = 252;
+   - glutamate: 0.414, n = 215.
+
+   The tiers on the observed table are therefore identical under both readings.
+5. **Declared sensitivity analyses**, each reported with its own null. Each line gives the
+   gated sources, the Supported-or-better count with the stage-associated count in
+   parentheses, then the chance expectation and p.
+   - X on its support rate, alone: 36 (7), expected 44.43, p 0.975.
+   - X on its support rate, with MOFA: 13 (4), expected 6.01, p 0.005. Under this reading the
+     support rate is recomputed and gated per draw.
+   - X alone, significance rate: 36 (7), expected 17.64, p 0.001.
+   - MOFA alone: 18 (4), expected 6.53, p 0.001.
+   - Class O with its two members pooled: 8 (1), expected 2.77, p 0.007.
+   - Pooled O with X: 5 (1). On the significance rate it is expected 1.90, p 0.033; on the
+     support rate, expected 2.24, p 0.060.
+
+**Code and checks.** The script is `v2/sensitivity/base_rate_gate_uniform.py`, with B = 1,000
+and seed 20261113 as in §5d-vi. Before any output is written, it asserts:
+- the tier identity check;
+- that the as-run rule reproduces `calibration/out/class_null_summary.tsv`;
+- that both X readings withhold the same targets on the observed table;
+- that the significance-rate gate is unchanged in every draw.
+
+Outputs: `v2/sensitivity/out/base_rate_gate_uniform_{summary,links}.tsv`. `writeup/v3/
+verify_numbers.py` re-tiers the run independently and checks 36, 18, 13 and 8 and the gated X
+targets, then checks that the script's summary agrees with it.
+
 ---
 
 ## 6. Notebook contracts
@@ -853,6 +964,69 @@ and the trees recover it. `R2_confounders`, `AUC_confounders_raw` (confounders a
 split) and `AUC_confounders_adjusted` (confounders alone, adjusted split; ≈ 0.5 unless
 confounding is nonlinear) are reported per target. Confounders are imputed once from the
 confounders alone (§7).
+
+**Target built on all samples: measured, not changed (2026-12-18, critical review B4,
+revision plan Phase 2.3).** As run, the residualising OLS and the median split are fitted on
+all 277 samples before nested CV, so every outer test fold helps set the label. The run is
+not changed; the size of the effect is measured by `v2/sensitivity/nb03_infold_residualisation.py`,
+which refits both on each outer training fold, holding the outer partition, the search and the
+XGBoost settings as run, and refits the confounder-only model the same way. Before reporting it
+asserts that the inputs match the run's table, that its label function given all samples
+reproduces the run's label, and that its per-fold routine reproduces `nested_cv_auc`. The
+run's AUC is not reproducible on other hardware (mean |gap| 0.011, max 0.041; "A run on
+different hardware is a new run"), so the as-run arm is recomputed on the same machine and the
+in-fold AUC is compared with it. Measured on the 47 targets (2,188 s, inputs digest
+`ee46c380ee09`): AUC change (in-fold minus as-run) mean -0.003, median -0.004, range -0.080
+(Ala-Ala) to +0.044 (Lys), mean |change| 0.020; 21 rise and 26 fall. The 8 confounder-
+unattributable targets are the same set under all three versions (published, as-run here,
+in-fold). The permutation test and SHAP are not refitted. Read: no systematic optimism, but
+single-target AUCs move by more than the hardware gap. Outputs:
+`v2/sensitivity/out/nb03_infold_residualisation{,_summary}.tsv` and `.log`. `writeup/v3/
+verify_numbers.py` recomputes every figure quoted in Methods, Results and Limitations from
+the per-target table and ties its run AUCs to the published benchmark table.
+
+**Known-producer recovery (2026-12-19, critical review A5, revision plan Phase 2.4).** The
+standard's detection sensitivity is bounded against a ground-truth set fixed before the rates
+were computed: a pair is admitted only where a primary paper demonstrates the organism itself
+making the metabolite (purified enzyme, knockout, defined culture or isotope tracing) and the
+species is among the 497 analysed. No reviews, no congeners, no genome-only inference. Eight
+pairs, four species, seven metabolites; sources with PMIDs in
+`writeup/v3/plans/known_producer_recovery_2026-12-19.md`. Script
+`v2/sensitivity/known_producer_recovery.py` asserts the tier identity check and reproduces the
+run (4,293 pairs, 82 Supported+) before computing anything. Measured: 3 of 8 recovered end to
+end; 3 of the 5 that pass the candidate screen; 3 lost at the screen (q 0.11, 0.16, 0.47), all
+with the expected positive sign. All 3 recovered pairs survive the base-rate gate and are among
+the 13 it leaves. One pair has the wrong sign: *E. coli* with agmatine, rho -0.21 at q 0.009,
+although the organism decarboxylates arginine to agmatine. **Owner decision, 19 Dec 2026 (task
+#57): report both rates with the two stages stated separately**, since reporting only 3/8
+charges the standard for the screen and only 3/5 hides the screen's misses. Outputs:
+`v2/sensitivity/out/known_producer_recovery{,_summary}.tsv`.
+
+> **Amendment 2026-12-20 (post hoc correction; the rule text above is left as written).**
+> "Among the 497 analysed" is wrong: 497 was the species count of the final evidence table,
+> and the analysed set is 500 species. The script (`v2/sensitivity/known_producer_recovery.py`,
+> `cohort_species = set(t["Species"])`) has always required the species to appear in the
+> candidate pool (460 species), which is stricter than membership of the 500. The manuscript
+> now states the rule as the species being "among the 500 analysed and appears in the candidate
+> pool". No pair's inclusion changes: all eight admitted species are in the candidate pool and
+> the 500, and the three excluded for absence (*M. morganii*, *C. sporogenes*, *L. brevis*) are
+> not among the 500 either.
+
+**Selection bias in the set, found and disclosed the same day (19 Dec 2026).** The set was
+built after the results existed, and three of the eight pairs had already been examined in
+this project, so their tier was known when they were admitted (`OUTCOME_KNOWN` in the script:
+*R. gnavus* with tryptamine and with phenethylamine, from the plan's established table, and
+*E. faecalis* with tyramine, from the Phase 0b review earlier the same session). Split by that
+flag: **3 of 3 recovered among the pairs whose outcome was known, 0 of 5 among those added
+blind** (of which only 2 reach the standard at all). The headline 3/8 is therefore carried
+entirely by the known subset. The split is confounded, since the known pairs are well known
+partly because their effects are large (rho 0.62, 0.61, 0.22), but that confounding is the
+selection bias rather than a defence against it. The rule adopted: **report both subsets and
+state in Results that the set was assembled after the results**; the rate is a loose upper
+bound on sensitivity, not a measure of it. Wilson 95% interval for 3/8 is 14% to 69%. With
+eight pairs these rates do not estimate the method's power, and the set is biased towards
+culturable, well-studied organisms. The *E. coli* agmatine counter-example does not depend on
+the denominator and is unaffected by any of this.
 
 ### NB04 — discarded (2026-10-20)
 `04_mp_trajectory.ipynb` was superseded (its subject, the MP arm, is excluded) and its

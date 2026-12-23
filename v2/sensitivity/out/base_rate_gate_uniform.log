@@ -1,0 +1,37 @@
+X gate: C00134_Putrescine  significance rate 0.282  support rate 0.282  (n = 252)
+X gate: C00025_Glu  significance rate 0.414  support rate 0.414  (n = 215)
+as_run      Supported+  82  CRC 7  Conclusive 1  (21 s)
+x           Supported+  36  CRC 7  Conclusive 0  (67 s)
+mofa        Supported+  18  CRC 4  Conclusive 0  (94 s)
+mofa_x      Supported+  13  CRC 4  Conclusive 0  (142 s)
+o_pooled    Supported+   8  CRC 1  Conclusive 0  (170 s)
+o_pooled_x  Supported+   5  CRC 1  Conclusive 0  (217 s)
+as_run reproduces v2/calibration/out/class_null_summary.tsv: OK
+      rule            x_gate                       statistic  observed  null_mean  null_lo95  null_hi95  p_empirical  expected_false_share
+    as_run              none              supported_plus_all        82      45.05     36.000       54.0       0.0010                 0.549
+    as_run              none                  conclusive_all         1       0.28      0.000        1.0       0.2637                 0.282
+    as_run              none supported_plus_stage_associated         7       4.07      1.000        7.0       0.0669                 0.582
+         x significance_rate              supported_plus_all        36      17.64     12.000       24.0       0.0010                 0.490
+         x significance_rate                  conclusive_all         0       0.03      0.000        1.0       1.0000                   NaN
+         x significance_rate supported_plus_stage_associated         7       4.07      1.000        7.0       0.0669                 0.582
+         x      support_rate              supported_plus_all        36      44.43     35.975       53.0       0.9750                 1.234
+         x      support_rate                  conclusive_all         0       0.28      0.000        1.0       1.0000                   NaN
+         x      support_rate supported_plus_stage_associated         7       4.07      1.000        7.0       0.0669                 0.582
+      mofa              none              supported_plus_all        18       6.53      3.000       11.0       0.0010                 0.363
+      mofa              none                  conclusive_all         0       0.01      0.000        0.0       1.0000                   NaN
+      mofa              none supported_plus_stage_associated         4       1.59      0.000        4.0       0.0549                 0.397
+    mofa_x significance_rate              supported_plus_all        13       5.01      2.000        9.0       0.0010                 0.385
+    mofa_x significance_rate                  conclusive_all         0       0.01      0.000        0.0       1.0000                   NaN
+    mofa_x significance_rate supported_plus_stage_associated         4       1.59      0.000        4.0       0.0549                 0.397
+    mofa_x      support_rate              supported_plus_all        13       6.01      2.000       10.0       0.0050                 0.462
+    mofa_x      support_rate                  conclusive_all         0       0.01      0.000        0.0       1.0000                   NaN
+    mofa_x      support_rate supported_plus_stage_associated         4       1.59      0.000        4.0       0.0549                 0.397
+  o_pooled              none              supported_plus_all         8       2.77      0.000        6.0       0.0070                 0.346
+  o_pooled              none                  conclusive_all         0       0.00      0.000        0.0       1.0000                   NaN
+  o_pooled              none supported_plus_stage_associated         1       0.49      0.000        2.0       0.3956                 0.490
+o_pooled_x significance_rate              supported_plus_all         5       1.90      0.000        5.0       0.0330                 0.381
+o_pooled_x significance_rate                  conclusive_all         0       0.00      0.000        0.0       1.0000                   NaN
+o_pooled_x significance_rate supported_plus_stage_associated         1       0.49      0.000        2.0       0.3956                 0.490
+o_pooled_x      support_rate              supported_plus_all         5       2.24      0.000        5.0       0.0599                 0.448
+o_pooled_x      support_rate                  conclusive_all         0       0.00      0.000        0.0       1.0000                   NaN
+o_pooled_x      support_rate supported_plus_stage_associated         1       0.49      0.000        2.0       0.3956                 0.490

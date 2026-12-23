@@ -1,0 +1,85 @@
+{
+ "contract": "CONTRACTS 5d-vii",
+ "B1_prediction": {
+  "targets": 47,
+  "melonnpan_predicted": 35,
+  "nb03_predictive": 37,
+  "both": 33,
+  "melonnpan_only": 2,
+  "nb03_only": 4,
+  "spearman_melonnpan_rho_vs_nb03_auc": 0.78,
+  "p": 3.360592992429165e-08,
+  "n_for_correlation": 35,
+  "note": "MelonnPan reports only metabolites it predicts at q < 0.05, so the correlation covers those targets only."
+ },
+ "B2_shortlists": {
+  "melonnpan": {
+   "named_pairs": 504,
+   "named_in_candidate_pool": 445,
+   "named_and_supported_plus": 27,
+   "supported_plus_total": 82,
+   "median_jaccard_vs_supported_plus": 0.0,
+   "targets_with_any_named": 30
+  },
+  "mimosa2": {
+   "named_pairs": 0,
+   "named_in_candidate_pool": 0,
+   "named_and_supported_plus": 0,
+   "supported_plus_total": 82,
+   "median_jaccard_vs_supported_plus": 0.0,
+   "targets_with_any_named": 0
+  },
+  "mimosa2_targets_fit_q_lt_0.1": [
+   "C00078[e]"
+  ]
+ },
+ "B3_independent_confirmation": {
+  "melonnpan": {
+   "X": {
+    "named_assessable": 417,
+    "named_support_rate": 0.091,
+    "other_support_rate": 0.063,
+    "odds_ratio": 1.49,
+    "p": 0.036116454193517764
+   },
+   "G": {
+    "named_assessable": 36,
+    "named_support_rate": 0.167,
+    "other_support_rate": 0.048,
+    "odds_ratio": 3.92,
+    "p": 0.01377816010143172
+   }
+  },
+  "mimosa2": {
+   "X": {
+    "named_assessable": 0
+   },
+   "G": {
+    "named_assessable": 0
+   }
+  }
+ },
+ "B4_positive_controls": [
+  {
+   "species": "Ruminococcus_B gnavus",
+   "metabolite": "C00398_Tryptamine",
+   "melonnpan": true,
+   "mimosa2": false,
+   "melonnpan_weight": 0.212042836235928
+  },
+  {
+   "species": "Ruminococcus_B gnavus",
+   "metabolite": "C05332_Phenethylamine",
+   "melonnpan": true,
+   "mimosa2": false,
+   "melonnpan_weight": 0.0654400892840913
+  },
+  {
+   "species": "Veillonella atypica",
+   "metabolite": "C00134_Putrescine",
+   "melonnpan": false,
+   "mimosa2": false,
+   "melonnpan_weight": 0.0
+  }
+ ]
+}

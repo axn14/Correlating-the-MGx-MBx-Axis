@@ -1,0 +1,23 @@
+rule	Species	Metabolite	Target_label	tier	Classes_supporting
+primary	CAG-83 sp000435555	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary	Ruminococcus_B gnavus	C00398_Tryptamine	a_priori_class	Supported	2/2 classes: OG
+primary	Ruminococcus_B gnavus	C05332_Phenethylamine	a_priori_class	Supported	2/2 classes: OG
+primary	Alistipes_A indistinctus	C00327_Citrulline	stage_associated	Supported	2/3 classes: OG
+primary	Alistipes onderdonkii	C00327_Citrulline	stage_associated	Supported	2/3 classes: OG
+primary	Enterococcus faecalis	C00483_Tyramine	a_priori_class	Supported	2/3 classes: OR
+primary	UBA3818 sp904397845	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary	UMGS1975 sp900546685	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary	Allochristensenella caecavium	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary	Ruminococcus_D bicirculans	C00624_N-Acetylglutamate	a_priori_class	Supported	2/3 classes: GX
+primary	Allisonella histaminiformans	C05127_1-Methylhistamine	stage_associated	Supported	2/2 classes: OX
+primary	Erwinia_A teleogrylli	C00079_Phe	stage_associated	Supported	2/2 classes: OX
+primary	Ruminococcus_B gnavus	C00077_Ornithine	a_priori_class	Supported	2/3 classes: OG
+primary_genome_gate	CAG-83 sp000435555	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary_genome_gate	Ruminococcus_B gnavus	C00398_Tryptamine	a_priori_class	Supported	2/2 classes: OG
+primary_genome_gate	Ruminococcus_B gnavus	C05332_Phenethylamine	a_priori_class	Supported	2/2 classes: OG
+primary_genome_gate	Enterococcus faecalis	C00483_Tyramine	a_priori_class	Supported	2/3 classes: OR
+primary_genome_gate	UBA3818 sp904397845	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary_genome_gate	UMGS1975 sp900546685	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary_genome_gate	Allochristensenella caecavium	C00624_N-Acetylglutamate	a_priori_class	Supported	2/2 classes: OX
+primary_genome_gate	Allisonella histaminiformans	C05127_1-Methylhistamine	stage_associated	Supported	2/2 classes: OX
+primary_genome_gate	Erwinia_A teleogrylli	C00079_Phe	stage_associated	Supported	2/2 classes: OX

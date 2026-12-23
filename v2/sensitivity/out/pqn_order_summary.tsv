@@ -1,0 +1,4 @@
+setting	robust_early	robust_advanced	robust_union	union_lost_vs_run	union_gained_vs_run	candidate_pool_pairs	pool_shared_with_run	pool_lost	pool_gained	grid_q05_pairs
+as_run	20	18	30			4293	4293	0	0	17251
+linear	20	18	30			4332	4271	22	61	17318
+logx	20	18	30			4332	4271	22	61	17324

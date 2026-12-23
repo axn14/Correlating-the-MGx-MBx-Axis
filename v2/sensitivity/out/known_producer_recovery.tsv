@@ -1,0 +1,9 @@
+Species	Metabolite	Short_name	Evidence	PMID	Rho_partial	QValue_partial	Enters_candidate_pool	Tier_class	Supported_plus	Correct_sign	Outcome_known_at_inclusion
+Escherichia coli	C01672_Cadaverine	cadaverine	CadBA lysine decarboxylase; cadaverine produced under acid/phosphate starvation	17209032	0.129575883572078	0.1595392851169632	False		False	True	False
+Escherichia coli	C00179_Agmatine	agmatine	AdiA arginine decarboxylase with AdiC arginine/agmatine antiporter; mutants defective	12867448	-0.2064355687318178	0.008782913681721	True	Unsupported (0/2 classes: -)	False	False	False
+Escherichia coli	C00134_Putrescine	putrescine	speF ornithine decarboxylase converts ornithine to putrescine; knockout raises ornithine	16933036	0.2330705804599554	0.0021823534859854	True	Observational only (1/3 classes: O)	False	True	False
+Enterococcus faecalis	C00483_Tyramine	tyramine	tdc insertional mutant abolishes 1,000 ug/ml tyramine production; growth unaffected	12089039	0.2186102931396272	0.0047800086498825	True	Supported (2/3 classes: OR)	True	True	True
+Enterococcus faecalis	C00134_Putrescine	putrescine	agmatine deiminase and putrescine transcarbamylase cloned, purified, crystallised	17028272	0.1419084830505204	0.1119859645282294	False		False	True	False
+Ruminococcus_B gnavus	C00398_Tryptamine	tryptamine	purified decarboxylase, tryptophan native substrate, >1000-fold selectivity	25263219	0.6182985582397966	7.84510616909149e-25	True	Supported (2/2 classes: OG)	True	True	True
+Ruminococcus_B gnavus	C05332_Phenethylamine	phenethylamine	distinct aromatic decarboxylase (Zhai 2023, Sugiyama 2022), not the cluster our reads detect	36857200	0.6057911470896278	1.0774840176888206e-23	True	Supported (2/2 classes: OG)	True	True	True
+Bacteroides fragilis	C00334_GABA	GABA	Bacteroides spp. produce large quantities of GABA; GABA-dependent co-culture bioassay	30531975	0.0790937395978196	0.468685927654785	False		False	True	False
