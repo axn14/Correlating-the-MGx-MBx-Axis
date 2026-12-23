@@ -97,7 +97,7 @@ Please cite the release you used and the original data publications: Yachida et 
 Erawijantari et al. 2020, Sinha et al. 2016 and Kim et al. 2020.
 
 - v2.1: Nair A. Correlating-the-MGx-MBx-Axis, version 2.1. Zenodo; 2026.
-  [DOI assigned when this release is archived]
+  https://doi.org/10.5281/zenodo.25565836
 - v2.0: Nair A. Correlating-the-MGx-MBx-Axis, version 2.0. Zenodo; 2026.
   https://doi.org/10.5281/zenodo.24323835
 - All versions (resolves to the latest release): https://doi.org/10.5281/zenodo.24323834

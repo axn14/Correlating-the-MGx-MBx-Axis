@@ -2,7 +2,7 @@
 
 ## v2.1 (December 2026)
 
-Archived at Zenodo: DOI assigned when this release is archived.
+Archived at Zenodo: https://doi.org/10.5281/zenodo.25565836
 
 v2.1 adds the post hoc analyses, the non-voting benchmark and an exploratory follow-up. The
 analysis core is unchanged: `utils.py`, `checks.py` and `evidence_tools.py` are byte-identical
